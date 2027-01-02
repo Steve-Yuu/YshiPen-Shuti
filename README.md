@@ -18,7 +18,7 @@ YShi笔书体（YShiPen-Shuti）是基于 Klee One 进行字符扩展及补充�
 
 ![範例](https://github.com/Steve-Yuu/YshiPen-Shuti/blob/main/images/1.JPG)
 ![範例2](https://github.com/Steve-Yuu/YshiPen-Shuti/blob/main/images/2.JPG)
-![3](https://github.com/Steve-Yuu/YshiPen-Shuti/blob/main/images/3.JPG)
+![3](https://github.com/Steve-Yuu/YshiPen-Shuti/blob/main/images/%E4%B8%89.png)
 ![注意事项](https://github.com/Steve-Yuu/YshiPen-Shuti/blob/main/images/4.JPG)
 ## 关于命名
 
