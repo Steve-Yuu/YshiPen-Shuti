@@ -85,11 +85,11 @@ YShi筆書體（YShiPen-Shuti）是基於 Klee One 進行字元擴展及補充�
 - 本字體異體版少許借用碑帖中的某些異體字
 - 本字體目前不計劃做等寬（MONO）
 - 本字體目前只有標點居中版
-- 本字體NULL、NEWMN版，notdef字符使用[霞鶩文楷v1.501版](https://github.com/lxgw/LxgwWenkaiTC/releases/tag/v1.501)起的，其餘的如CL、TC（CLT）、CLS均自制
+- 本字體NULL、NEWMN版，notdef字符使用[霞鶩文楷v1.501版](https://github.com/lxgw/LxgwWenkaiTC/releases/tag/v1.501)起的，其餘的如CL、CLT、CLS均自制
 - 在製作衍生字體時，字體名稱不可使用原有字體的「保留名稱」
 <span lang="zh-cn">「YShi笔书」</span>
 <span lang="zh-hk">「YShi筆書」</span>
 或「YShiPen-Shuti」。
-- 關於各種尾碼的含義：CL（傳統舊字形）、CLS（傳統舊字形變體）、TC（又稱CLT，舊字形，摻雜港台常用字形）、新筆書（又名null版，折中舊字形，混雜現代字形常用字形）、MN（現代字形，偏港台常用字形）
+- 關於各種尾碼的含義：CL（傳統舊字形）、CLS（傳統舊字形變體）、CLT（舊字形，摻雜港台常用字形）、新筆書（又名null版，折中舊字形，混雜現代字形常用字形）、MN（現代字形，偏港台常用字形）
 
 若有問題，歡迎在issue進行回饋
